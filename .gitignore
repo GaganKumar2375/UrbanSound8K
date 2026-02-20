@@ -1,0 +1,70 @@
+# Large model files
+*.h5
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Audio files and datasets
+fold1/
+fold2/
+fold3/
+fold4/
+fold5/
+fold6/
+fold7/
+fold8/
+fold9/
+fold10/
+*.wav
+*.mp3
+*.flac
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Images (optional - uncomment if you want to exclude)
+# *.png
+# *.jpg
+# *.jpeg
+
+# Uploads directory
+uploads/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

@@ -1,0 +1,79 @@
+====================================================================
+        VIOLENCE DETECTION SYSTEM - SERVER INFORMATION
+====================================================================
+
+✅ SERVER STATUS: Configured for Auto-Start
+
+🌐 ACCESS URL: http://localhost:8080
+
+====================================================================
+                        AUTO-START SETUP
+====================================================================
+
+✔️ Server will automatically start when Windows boots
+✔️ Runs in background (hidden window)
+✔️ Always accessible at http://localhost:8080
+
+====================================================================
+                      MANUAL CONTROLS
+====================================================================
+
+▶️  START SERVER MANUALLY:
+   Double-click: start_server.bat (visible window)
+   OR
+   Double-click: start_server_hidden.vbs (hidden window)
+
+⏹️  STOP SERVER:
+   1. Open Task Manager (Ctrl + Shift + Esc)
+   2. Find "python.exe" running app.py
+   3. End the task
+
+🔄 RESTART SERVER:
+   1. Stop the server (see above)
+   2. Run start_server.bat or start_server_hidden.vbs
+
+====================================================================
+                      STARTUP LOCATION
+====================================================================
+
+Shortcut Location:
+C:\Users\gagan\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\ViolenceDetectionServer.lnk
+
+To DISABLE auto-start:
+- Delete the shortcut from Startup folder
+
+To RE-ENABLE auto-start:
+- Run start_server_hidden.vbs manually once
+
+====================================================================
+                      TROUBLESHOOTING
+====================================================================
+
+❌ If website doesn't load:
+   1. Check if server is running:
+      Open Task Manager → Look for python.exe
+   
+   2. Check port 8080:
+      Run in PowerShell: netstat -ano | findstr :8080
+   
+   3. Restart server using start_server.bat
+
+❌ If model doesn't load:
+   - Ensure urban_sound_model_augmented.h5 exists
+   - Check app.py for error messages
+
+====================================================================
+                      SYSTEM REQUIREMENTS
+====================================================================
+
+✔️ Python 3.13.0
+✔️ TensorFlow & Keras
+✔️ Flask
+✔️ librosa
+✔️ numpy
+
+====================================================================
+
+🚨 Violence Detection System - Always Ready!
+
+====================================================================
